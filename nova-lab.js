@@ -20,7 +20,7 @@ function novaRich(value){
   }).join('');
   const lines=String(value).replace(/\r\n?/g,'\n').split('\n');
   let out=[],para=[],items=[],kind='',start=1;
-  const flushP=()=>{if(para.length){out.push('<p>'+para.map(inline).join('<br>')+'</p>');para=[];}};
+  const flushP=()=>{if(para.length){out.push(para.map(line=>'<p>'+inline(line)+'</p>').join(''));para=[];}};
   const flushL=()=>{if(items.length){out.push('<'+kind+(kind==='ol'&&start!==1?' start="'+start+'"':'')+'>'+items.map(t=>'<li>'+inline(t)+'</li>').join('')+'</'+kind+'>');items=[];kind='';}};
   const cells=s=>s.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(x=>x.trim());
   for(let i=0;i<lines.length;i++){
