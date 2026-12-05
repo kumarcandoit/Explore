@@ -350,3 +350,18 @@
   text-align: left;
   overflow-y: auto;
 }
+
+/* NOVA safe response formatting */
+#novaLab .nl-bubble .nova-rich{white-space:normal;overflow-wrap:anywhere;line-height:inherit;text-align:left;min-width:0;max-width:100%;}
+#novaLab .nl-bubble .nova-rich p{margin:0 0 .65em;line-height:inherit;color:inherit;font:inherit;}
+#novaLab .nl-bubble .nova-rich ul,#novaLab .nl-bubble .nova-rich ol{margin:0 0 .65em;padding:0 0 0 1.45em;display:block;}
+#novaLab .nl-bubble .nova-rich ul{list-style:disc outside;}
+#novaLab .nl-bubble .nova-rich ol{list-style:decimal outside;}
+#novaLab .nl-bubble .nova-rich li{display:list-item;margin:.22em 0;padding:0;color:inherit;line-height:inherit;}
+#novaLab .nl-bubble .nova-rich strong{font-weight:700;color:inherit;}
+#novaLab .nl-bubble .nova-rich em{font-style:italic;}
+#novaLab .nl-bubble .nova-rich > :last-child{margin-bottom:0;}
+#novaLab .nl-bubble .nova-rich-table{max-width:100%;overflow-x:auto;margin:0 0 .65em;}
+#novaLab .nl-bubble .nova-rich table{border-collapse:collapse;font:inherit;width:max-content;min-width:100%;}
+#novaLab .nl-bubble .nova-rich th,#novaLab .nl-bubble .nova-rich td{border:1px solid #d3dee9;padding:.4em .55em;text-align:left;vertical-align:top;white-space:normal;max-width:18em;}
+#novaLab .nl-bubble .nova-rich th{font-weight:700;}
