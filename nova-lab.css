@@ -256,3 +256,97 @@
 #novaLab .nl-validation-footer-status strong{font-weight:600;}
 #novaLab .nl-validation-footer p{font-size:13px;line-height:1.5;margin:0;}
 #novaLab .nl-validation-footer p:last-child{font-size:12px;opacity:.65;}
+
+
+/* NOVA chat polish */
+#novaLab .nl-chat-head [data-nl-reset] {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  border:1px solid #cdd9e7; border-radius:8px; padding:7px 10px;
+  color:#18334c; background:#fff; font-size:12px; font-weight:600;
+  white-space:nowrap; cursor:pointer; min-height:34px;
+}
+#novaLab .nl-chat-head [data-nl-reset] svg {width:15px;height:15px;flex:none;}
+#novaLab .nl-chat-head [data-nl-reset]:hover:not(:disabled) {background:#f0f5fa;border-color:#9bb4ce;}
+#novaLab .nl-chat-head [data-nl-reset]:disabled {opacity:.45;cursor:default;}
+#novaLab .nl-chat-head [data-nl-reset]:focus-visible {outline:2px solid #1965a8;outline-offset:2px;}
+#novaLab .nl-trust-footer {display:grid;justify-items:center;gap:3px;text-align:center;padding:3px 2px 1px;color:#18334c;}
+#novaLab .nl-trust-brand {display:flex;justify-content:center;align-items:center;gap:5px;font-size:12px;font-weight:600;line-height:1.35;}
+#novaLab .nl-trust-brand svg {width:15px;height:15px;flex:none;color:#1965a8;}
+#novaLab .nl-trust-footer p {font-size:11px;line-height:1.35;color:#52677b;margin:0;}
+
+
+/* NOVA final chat layout v2 */
+#novaLab .nl-chat {font-family:Arial,Helvetica,sans-serif;}
+#novaLab .nl-chat-head small {
+  font-family:Arial,Helvetica,sans-serif !important;
+  font-size:12px; font-weight:400; line-height:1.4;
+  letter-spacing:.025em; text-transform:none; margin:3px 0 0;
+  color:#62748a;
+}
+#novaLab .nl-chat-head [data-nl-reset] {font-family:inherit;}
+#novaLab .nl-composer {padding:12px 14px 16px; gap:10px;}
+#novaLab .nl-composer form[data-nl-send] {
+  display:flex; align-items:center; gap:8px; padding:8px 10px;
+  min-height:60px; box-sizing:border-box;
+}
+#novaLab .nl-composer form[data-nl-send] textarea {
+  flex:1 1 0; min-width:0; width:auto; margin:0;
+  font-family:inherit; font-size:14px; line-height:1.4;
+  padding:6px; box-sizing:border-box;
+}
+#novaLab .nl-composer form[data-nl-send] button[type="submit"] {
+  position:static; transform:none; align-self:center;
+  display:flex; align-items:center; justify-content:center;
+  flex:0 0 36px; width:36px; height:36px; margin:0; padding:0;
+  border-radius:50%; font-family:inherit; font-size:23px; line-height:1;
+}
+#novaLab .nl-trust-footer {
+  display:flex; flex-direction:column; align-items:center;
+  justify-content:center; text-align:center; gap:4px;
+  padding:3px 4px 0; font-family:inherit;
+}
+#novaLab .nl-trust-brand {
+  display:flex; align-items:center; justify-content:center;
+  gap:6px; font-family:inherit; font-size:13px;
+  font-weight:600; line-height:1.45; color:#18334c;
+}
+#novaLab .nl-trust-brand svg {width:16px;height:16px;flex:none;color:#1965a8;}
+#novaLab .nl-trust-footer p {
+  font-family:inherit; font-size:12px; font-weight:400;
+  line-height:1.45; color:#64748b; margin:0;
+}
+@media(max-width:760px){
+  #novaLab .nl-composer form[data-nl-send] textarea {font-size:16px;}
+  #novaLab .nl-trust-brand {font-size:12px;}
+  #novaLab .nl-trust-footer p {font-size:11px;}
+}
+
+
+/* NOVA compact send button v3 */
+#novaLab .nl-composer form[data-nl-send] button[type="submit"] {
+  flex:0 0 28px !important; width:28px !important; height:28px !important;
+  min-width:28px !important; min-height:28px !important;
+  max-width:28px; max-height:28px; padding:0 !important; margin:0 !important;
+  position:static !important; transform:none !important;
+  align-self:center; display:grid !important; place-items:center;
+  border-radius:50%; box-sizing:border-box; line-height:1;
+}
+#novaLab .nl-composer form[data-nl-send] button[type="submit"] svg {
+  display:block; width:15px !important; height:15px !important;
+  margin:0; padding:0; flex:none; pointer-events:none;
+}
+
+
+/* NOVA centered composer text v4 */
+#novaLab .nl-composer form[data-nl-send] textarea {
+  align-self: center !important;
+  box-sizing: border-box !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  max-height: 40px !important;
+  line-height: 20px !important;
+  padding: 10px 6px !important;
+  margin: 0 !important;
+  text-align: left;
+  overflow-y: auto;
+}
