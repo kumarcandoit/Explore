@@ -1,0 +1,258 @@
+/* NOVA lab only; other experiments retain original styles. */
+#novaLab{--nl-line:var(--line,#363a30);--nl-accent:var(--accent,#d5fc51);font-size:14px;line-height:1.5}#novaLab *{box-sizing:border-box}#novaLab button,#novaLab input,#novaLab textarea{font:inherit}#novaLab button{cursor:pointer}#novaLab .nl-tabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--nl-line);padding:12px 0;margin-bottom:18px}#novaLab .nl-tabs button{padding:10px 13px;background:transparent;color:inherit;border:1px solid transparent;font-size:13px}#novaLab .nl-tabs button[aria-pressed=true]{border-color:var(--nl-line);border-bottom:2px solid var(--nl-accent);color:var(--nl-accent)}#novaLab .nl-grid{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);gap:18px;align-items:stretch}#novaLab .nl-panel{padding:20px;border:1px solid var(--nl-line);min-width:0}#novaLab .nl-kicker{font:11px/1.5 monospace;letter-spacing:.08em;color:var(--nl-accent);text-transform:uppercase}#novaLab .nl-scenario{display:flex;gap:10px;justify-content:space-between;align-items:center;width:100%;text-align:left;border:1px solid var(--nl-line);background:transparent;color:inherit;padding:13px;margin:8px 0}#novaLab .nl-scenario[aria-pressed=true]{border-color:var(--nl-accent);color:var(--nl-accent)}#novaLab .nl-tag{font:10px/1.4 monospace;opacity:.8;text-transform:uppercase;white-space:nowrap}#novaLab .nl-chat{color:#16324f;background:#f4f7fc;border:1px solid #dbe4f0;border-radius:15px;overflow:hidden;display:flex;flex-direction:column;min-height:590px;min-width:0;padding:0;font-family:Arial,sans-serif}#novaLab .nl-chat-head{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid #e0e7f0;gap:10px}#novaLab .nl-chat-head strong{font-size:17px}#novaLab .nl-chat-head button{border:0;background:transparent;color:#36536c;font-size:13px;padding:6px}#novaLab .nl-chat-body{flex:1;min-height:300px;max-height:470px;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:10px}#novaLab .nl-welcome{margin:auto;text-align:center;max-width:370px;padding:12px 0}#novaLab .nl-welcome img{display:block;width:min(100%,270px);margin:0 auto 12px;border-radius:18px}#novaLab .nl-welcome h4{font-size:25px;line-height:1.2;margin:12px 0 8px;color:#17324d}#novaLab .nl-welcome p{font-size:14px;color:#53677b;margin:0}#novaLab .nl-bubble{max-width:90%;white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px;border-radius:13px;background:#fff;color:#19334c;align-self:flex-start;border:1px solid #dce6ef}#novaLab .nl-bubble.user{align-self:flex-end;background:#e0edff;border-color:#d0e1f7}#novaLab .nl-composer{background:#fff;border-top:1px solid #dce5f0;padding:14px;display:grid;gap:9px}#novaLab .nl-composer textarea,#novaLab .nl-composer input{width:100%;border:1px solid #a9bbcf;border-radius:8px;background:white;color:#16324f;padding:10px;resize:vertical}#novaLab .nl-composer button{border:0;border-radius:7px;background:#1766ad;color:#fff;padding:10px 16px;font-weight:bold}#novaLab .nl-composer button:disabled{opacity:.45;cursor:default}#novaLab .nl-status{font-size:12px;color:#52677b;margin:0}#novaLab .nl-caption{font-size:12px;opacity:.78;margin:12px 0 0}#novaLab .nl-arch{background:#f7fafc;color:#172b43;border-radius:10px;padding:14px;overflow:auto}#novaLab .nl-arch svg{display:block;min-width:700px;width:100%;height:auto}#novaLab .nl-evidence{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}#novaLab .nl-evidence button{background:transparent;color:inherit;text-align:left;border:1px solid var(--nl-line);padding:12px}#novaLab .nl-evidence img{width:100%;height:160px;object-fit:contain;background:#f7f9fc;display:block;margin-bottom:12px}#novaLab .nl-list{display:grid;gap:9px}#novaLab .nl-item{border:1px solid var(--nl-line);padding:14px;display:grid;gap:5px}#novaLab .nl-item strong{font-size:15px}#novaLab .nl-item p{margin:0;opacity:.8}#novaLab .nl-dot{display:inline-flex;gap:5px;padding:8px}#novaLab .nl-dot i{width:6px;height:6px;border-radius:50%;background:#547799;animation:nl-pulse 1.2s infinite}#novaLab .nl-dot i:nth-child(2){animation-delay:.15s}#novaLab .nl-dot i:nth-child(3){animation-delay:.3s}@keyframes nl-pulse{0%,80%,100%{opacity:.35}40%{opacity:1}}#novaLab .nl-metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}#novaLab .nl-metrics strong{font-size:30px;display:block;color:var(--nl-accent)}.nl-dialog{width:min(95vw,1250px);max-width:95vw;max-height:94vh;border:1px solid #9aabc0;border-radius:12px;background:#f6f8fb;color:#17324d;padding:0;overflow:hidden}.nl-dialog::backdrop{background:#000b}.nl-dialog .nl-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:12px;background:white;border-bottom:1px solid #ccd6e2}.nl-dialog .nl-toolbar strong{flex:1}.nl-dialog button{background:#fff;color:#16324f;border:1px solid #a9bbcf;border-radius:5px;padding:7px 11px;cursor:pointer}.nl-dialog .nl-viewport{overflow:auto;height:min(76vh,850px);padding:10px}.nl-dialog img{display:block;max-width:none;margin:0 auto;height:auto}.nl-dialog p{padding:8px 12px;margin:0;font-size:12px}.nl-dialog button:focus-visible,#novaLab button:focus-visible{outline:2px solid #2684d3;outline-offset:2px}@media(max-width:760px){#novaLab .nl-grid,#novaLab .nl-evidence{grid-template-columns:1fr}#novaLab .nl-chat{min-height:540px}#novaLab .nl-panel{padding:12px}#novaLab .nl-scenario{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){#novaLab .nl-dot i{animation:none}}
+
+#novaLab .nl-composer form{display:grid;gap:8px}#novaLab .nl-composer form button{justify-self:end}#novaLab .nl-arch{margin-top:12px}#novaLab .nl-evidence{grid-template-columns:1.7fr 1fr}#novaLab .nl-evidence img{height:210px}@media(max-width:760px){#novaLab .nl-evidence{grid-template-columns:1fr}}
+
+/* V2: focused product showcase */
+#novaLab .nl-title h3{font-size:clamp(27px,3vw,40px);line-height:1.15;margin:0 0 9px;letter-spacing:-.035em}#novaLab .nl-title p{margin:0;opacity:.78;font-size:15px}#novaLab .nl-tabs{gap:20px;padding:16px 0 0;margin-bottom:24px}#novaLab .nl-tabs button{padding:10px 0;border:0;border-bottom:2px solid transparent;font-size:14px}#novaLab .nl-tabs button[aria-pressed=true]{border:0;border-bottom:2px solid var(--nl-accent)}#novaLab .nl-v2-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center}#novaLab .nl-intro h4{font-size:clamp(22px,2.7vw,34px);line-height:1.15;margin:0 0 12px;letter-spacing:-.03em}#novaLab .nl-intro p{font-size:15px;max-width:34ch;opacity:.8;margin:0 0 24px}#novaLab .nl-quick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:25px}#novaLab .nl-quick .nl-scenario{width:auto;border-radius:30px;padding:10px 14px;margin:0;font-size:13px;gap:14px}#novaLab .nl-commerce{font-size:13px;text-decoration:underline;text-underline-offset:4px}#novaLab .nl-chat{background:#fff;min-height:480px;border-radius:13px;box-shadow:0 8px 28px #0001}#novaLab .nl-chat-head{padding:13px 17px}#novaLab .nl-chat-head small{display:block;font-size:11px;color:#62748a;font-weight:normal;margin-top:2px}#novaLab .nl-head-actions{display:flex;align-items:center;gap:5px}#novaLab .nl-chat-head [data-nl-access]{border:1px solid #cdd9e7;border-radius:20px;font-size:12px;padding:7px 11px}#novaLab .nl-chat-body{min-height:290px;max-height:360px;padding:14px;background:linear-gradient(180deg,#f6f8fc 0%,#fff 100%)}#novaLab .nl-welcome img{width:min(100%,220px);margin:0 auto 10px}#novaLab .nl-welcome h4{font-size:24px;margin:8px 0}#novaLab .nl-composer{padding:12px 14px;border-top:0;gap:6px}#novaLab .nl-composer form{display:flex;align-items:end;gap:8px;border:1px solid #bac9da;border-radius:12px;padding:7px}#novaLab .nl-composer textarea{min-width:0;flex:1;border:0;resize:none;padding:7px;outline-offset:1px;font-size:13px}#novaLab .nl-composer button{flex:none;width:33px;height:33px;padding:0;border-radius:50%;font-size:20px}#novaLab .nl-composer .nl-status{font-size:11px;text-align:center}#novaLab .nl-notes{font-size:11px;opacity:.75;margin-top:16px}#novaLab .nl-notes summary,#novaLab .nl-technical summary{cursor:pointer}#novaLab .nl-notes p{max-width:75ch}#novaLab .nl-technical{display:grid;gap:8px;margin-top:24px}#novaLab .nl-technical details{border:1px solid var(--nl-line);padding:14px}#novaLab .nl-technical summary{font-size:15px;font-weight:600}#novaLab .nl-technical details[open] summary{margin-bottom:12px}.nl-dialog.nl-access{width:min(420px,92vw);padding:22px}.nl-access form{display:grid;gap:12px}.nl-access-top{display:flex;align-items:center;justify-content:space-between}.nl-access-top strong{font-size:20px}.nl-access form p{padding:0;font-size:14px}.nl-access label{font-size:13px}.nl-access input{width:100%;font:inherit;padding:10px;border:1px solid #a9bbcf;border-radius:7px;background:#fff;color:#16324f}.nl-access .nl-access-submit{background:#1766ad;color:white;border:0;padding:11px}.nl-access .nl-access-submit:disabled{opacity:.5}@media(max-width:760px){#novaLab .nl-v2-grid{grid-template-columns:1fr;gap:22px}#novaLab .nl-chat{min-height:450px}#novaLab .nl-intro p{margin-bottom:14px}#novaLab .nl-quick{margin-bottom:14px}#novaLab .nl-tabs{gap:16px}}
+
+/* Responsive NOVA chat height */
+#novaLab .nl-chat {
+  height: clamp(620px, 76vh, 740px);
+  min-height: 0;
+}
+
+#novaLab .nl-chat-body {
+  flex: 1 1 0;
+  min-height: 0;
+  max-height: none;
+  overflow-y: auto;
+}
+
+#novaLab .nl-chat-head,
+#novaLab .nl-composer {
+  flex-shrink: 0;
+}
+
+@media (max-width: 760px) {
+  #novaLab .nl-chat {
+    height: clamp(440px, 78vh, 620px);
+    height: clamp(440px, 78dvh, 620px);
+    width: 100%;
+  }
+
+  #novaLab .nl-welcome img {
+    width: min(100%, 180px);
+  }
+
+  #novaLab .nl-composer textarea {
+    font-size: 16px;
+  }
+}
+
+/* Seven customer scenarios */
+#novaLab .nl-quick {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+#novaLab .nl-quick .nl-scenario {
+  width: 100%;
+  min-height: 48px;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 13px;
+}
+
+#novaLab .nl-quick .nl-scenario:last-child {
+  grid-column: 1 / -1;
+}
+
+#novaLab .nl-intro p {
+  max-width: 44ch;
+}
+
+@media (max-width: 480px) {
+  #novaLab .nl-quick {
+    grid-template-columns: 1fr;
+  }
+
+  #novaLab .nl-quick .nl-scenario {
+    min-height: 44px;
+  }
+}
+
+/* Restore capsule-style scenario buttons */
+#novaLab .nl-quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#novaLab .nl-quick .nl-scenario {
+  width: auto;
+  min-height: 44px;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  #novaLab .nl-quick .nl-scenario {
+    max-width: 100%;
+    white-space: normal;
+  }
+}
+
+/* NOVA architecture V3 — scoped to architecture, not Playground. */
+#novaLab .nl-architecture-v3 h4{font-size:clamp(20px,2vw,26px);letter-spacing:-.025em;margin:0 0 7px;font-weight:600}
+#novaLab .nl-arch-intro{font-size:14px;opacity:.8;margin:0 0 16px;line-height:1.55}
+#novaLab .nl-diagram-card{margin:0 0 14px;min-width:0}
+#novaLab .nl-diagram-card button{display:block;width:100%;border:1px solid var(--nl-line);border-radius:10px;overflow:hidden;background:transparent;color:inherit;padding:0;text-align:left;cursor:zoom-in}
+#novaLab .nl-diagram-card img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#f7f9fc;padding:12px;box-sizing:border-box}
+#novaLab .nl-diagram-card button>span{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 15px;font-size:13px}
+#novaLab .nl-diagram-card button>span>span{color:var(--nl-accent);white-space:nowrap}
+#novaLab .nl-diagram-card figcaption{font-size:12px;opacity:.72;line-height:1.5;margin-top:8px}
+#novaLab .nl-arch-legend{display:flex;flex-wrap:wrap;gap:12px 22px;font-size:12px;opacity:.85;margin:12px 0 0}
+#novaLab .nl-arch-legend span{display:flex;align-items:center;gap:7px}
+#novaLab .nl-arch-legend i{display:inline-block;width:23px;border-top:2px solid #6d97bc}
+#novaLab .nl-arch-legend span+span i{border-top:2px dashed #a17bc4}
+#novaLab .nl-agent-section{border-top:1px solid var(--nl-line);margin-top:28px;padding-top:25px}
+#novaLab .nl-agent-cards{display:grid;gap:10px}
+#novaLab .nl-agent-cards details{border:1px solid var(--nl-line);border-radius:8px;padding:14px;min-width:0}
+#novaLab .nl-agent-cards summary{cursor:pointer;font-size:15px;font-weight:600}
+#novaLab .nl-agent-cards summary small{display:block;font-size:12px;opacity:.7;font-weight:400;margin:5px 0 0 18px}
+#novaLab .nl-agent-cards details[open] summary{margin-bottom:16px}
+.nl-architecture-viewer .nl-viewport{height:min(74vh,850px);overscroll-behavior:contain;touch-action:pan-x pan-y}
+.nl-architecture-viewer .nl-viewport img{max-width:none;max-height:none;object-fit:contain}
+@media(max-width:760px){#novaLab .nl-diagram-card img{max-height:300px;padding:5px}#novaLab .nl-agent-section{margin-top:22px;padding-top:20px}.nl-architecture-viewer .nl-viewport{height:65vh}.nl-architecture-viewer .nl-toolbar button{min-height:40px}}
+
+/* Final architecture preview — scoped to architecture only. */
+#novaLab .nl-final-architecture{margin:0;padding:0;min-width:0}
+#novaLab .nl-final-architecture .nl-diagram-card img{max-height:none;width:100%;height:auto;padding:0;object-fit:contain}
+#novaLab .nl-final-agent{margin-top:18px;border:1px solid var(--nl-line);border-radius:8px;padding:14px;min-width:0}
+#novaLab .nl-final-agent summary{cursor:pointer;font-weight:600;min-height:32px}
+#novaLab .nl-final-agent[open] summary{margin-bottom:10px}
+@media(max-width:760px){#novaLab .nl-final-architecture .nl-diagram-card button>span{padding:10px;min-height:44px}.nl-architecture-viewer .nl-viewport{height:60dvh}}
+
+/* NOVA compact architecture preview */
+#novaLab .nl-final-architecture > .nl-diagram-card { width:100%; max-width: min(900px, calc(480px * 1600 / 974)); margin:0 auto 18px; }
+#novaLab .nl-final-architecture > .nl-diagram-card img { display:block; width:100%; height:auto; max-height:480px; object-fit:contain; padding:0; }
+@media(max-width:760px){#novaLab .nl-final-architecture > .nl-diagram-card {max-width:100%;} #novaLab .nl-final-architecture > .nl-diagram-card img {max-height:none;}}
+
+
+/* NOVA architecture footer cleanup */
+#novaLab .nl-final-architecture > .nl-diagram-card figcaption,
+#novaLab .nl-final-architecture > .nl-diagram-card button > span > strong {
+    display: none !important;
+}
+#novaLab .nl-final-architecture > .nl-diagram-card button > span {
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+/* NOVA matched architecture cards */
+#novaLab .nl-final-architecture > .nl-diagram-card,
+#novaLab .nl-final-architecture .nl-final-agent > .nl-diagram-card {width:100%;max-width:min(900px, calc(480px * 1600 / 974));margin:0 auto 18px;}
+#novaLab .nl-final-architecture .nl-diagram-card img {display:block;width:100%;height:auto;max-height:480px;object-fit:contain;padding:0;}
+#novaLab .nl-final-architecture .nl-diagram-card button>span {justify-content:flex-end!important;}
+#novaLab .nl-final-architecture .nl-final-agent {margin-top:18px;}
+#novaLab .nl-final-architecture .nl-final-agent > .nl-diagram-card {margin-bottom:0;}
+@media(max-width:760px){#novaLab .nl-final-architecture > .nl-diagram-card,#novaLab .nl-final-architecture .nl-final-agent > .nl-diagram-card{max-width:100%;}#novaLab .nl-final-architecture .nl-diagram-card img{max-height:none;}}
+
+
+/* NOVA routing preview enlargement */
+#novaLab .nl-final-architecture .nl-final-agent > .nl-diagram-card {
+    width: 100%;
+    max-width: 1100px;
+}
+
+#novaLab .nl-final-agent > .nl-diagram-card img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+}
+
+@media (max-width: 760px) {
+    #novaLab .nl-final-architecture .nl-final-agent > .nl-diagram-card {
+        max-width: 100%;
+    }
+}
+
+
+/* NOVA accordion consistency */
+#novaLab .nl-final-agent {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid var(--nl-line);
+    border-radius: 0;
+    padding: 14px;
+    margin-bottom: 0;
+}
+#novaLab .nl-final-agent summary {
+    font-size: 15px;
+    font-weight: 600;
+    min-height: 0;
+    cursor: pointer;
+}
+#novaLab .nl-final-agent[open] summary {
+    margin-bottom: 12px;
+}
+#novaLab .nl-technical {
+    margin-top: 8px;
+}
+
+/* NOVA security grid v1 */
+#novaLab .nl-security-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+#novaLab .nl-security-card{min-width:0;border:1px solid var(--nl-line,#393d32);padding:24px;display:flex;flex-direction:column;align-items:flex-start;gap:9px;}
+#novaLab .nl-security-card svg{width:29px;height:29px;flex:none;color:var(--nl-accent,#d4ff50);margin-bottom:5px;}
+#novaLab .nl-security-card h4{font-family:inherit;font-size:19px;font-weight:600;line-height:1.3;margin:0;color:inherit;}
+#novaLab .nl-security-label{font:11px/1.5 monospace;letter-spacing:.065em;text-transform:uppercase;color:var(--nl-accent,#d4ff50);}
+#novaLab .nl-security-card p{font-size:14px;line-height:1.6;margin:0;opacity:.8;overflow-wrap:anywhere;}
+@media(max-width:640px){#novaLab .nl-security-grid{grid-template-columns:minmax(0,1fr);}#novaLab .nl-security-card{padding:18px;}}
+
+
+/* NOVA security grid alignment */
+#novaLab .nl-security-grid {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+@media (max-width: 760px) {
+    #novaLab .nl-security-grid {
+        max-width: 100%;
+    }
+}
+
+
+/* NOVA security card content centering */
+#novaLab .nl-security-grid > * {
+    text-align: center !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+#novaLab .nl-security-grid > * svg {
+    display: block;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* NOVA validation dashboard v1 */
+#novaLab .nl-validation-dashboard{width:100%;max-width:1100px;margin:0 auto;box-sizing:border-box;}
+#novaLab .nl-validation-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+#novaLab .nl-validation-metrics article{min-width:0;border:1px solid var(--nl-line,#393d32);padding:24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;}
+#novaLab .nl-validation-number{font-size:42px;font-weight:700;line-height:1.1;color:var(--nl-accent,#d4ff50);}
+#novaLab .nl-validation-metrics h4{margin:0;font-size:19px;}
+#novaLab .nl-validation-dashboard p{margin:0;font-size:14px;line-height:1.55;opacity:.8;overflow-wrap:anywhere;}
+#novaLab .nl-validation-bar{height:4px;width:100%;max-width:260px;background:var(--nl-accent,#d4ff50);border-radius:10px;margin:7px 0 2px;}
+#novaLab .nl-validation-metrics small,#novaLab .nl-validation-heading{font:11px/1.5 monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--nl-accent,#d4ff50);}
+#novaLab .nl-validation-heading{margin:25px 0 8px;}
+#novaLab .nl-validation-row{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;border-bottom:1px solid var(--nl-line,#393d32);padding:13px 0;}
+#novaLab .nl-validation-row svg{width:20px;height:20px;color:var(--nl-accent,#d4ff50);}
+#novaLab .nl-validation-row strong{font-size:14px;font-weight:600;}
+#novaLab .nl-validation-row>span{font-size:12px;color:var(--nl-accent,#d4ff50);}
+#novaLab .nl-validation-note{text-align:center;margin:16px 0 0!important;font-size:11px!important;}
+@media(max-width:640px){#novaLab .nl-validation-metrics{grid-template-columns:minmax(0,1fr);}#novaLab .nl-validation-metrics article{padding:18px;}#novaLab .nl-validation-row{gap:8px;}}
+
+/* NOVA approved validation footer */
+#novaLab .nl-validation-footer{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;padding:8px 12px 4px;}
+#novaLab .nl-validation-footer-status{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--nl-accent,#d4ff50);font-size:15px;line-height:1.5;}
+#novaLab .nl-validation-footer-status svg{width:22px;height:22px;flex-shrink:0;}
+#novaLab .nl-validation-footer-status strong{font-weight:600;}
+#novaLab .nl-validation-footer p{font-size:13px;line-height:1.5;margin:0;}
+#novaLab .nl-validation-footer p:last-child{font-size:12px;opacity:.65;}
