@@ -17,7 +17,29 @@
 .chat .bubble .nova-rich th,.chat .bubble .nova-rich td{border:1px solid #d3dee9;padding:.4em .55em;text-align:left;vertical-align:top;white-space:normal;max-width:18em;}
 .chat .bubble .nova-rich th{font-weight:700;}
 
-</style></head><body><header class="nav"><div class="logo">YK<span class="accent">.</span></div><span class="mono muted">CRM / CODE / AI — EXPERIENCE PREVIEW</span><button id="theme" aria-pressed="false">Light mode</button></header><main class="wrap"><section id="experiences"><div class="sectionhead"><div><span class="mono accent">04 / Interactive experiences</span><h2>Built for<br><span class="accent">the real world.</span></h2></div><p>Explore how I solve everyday business challenges through Salesforce, intelligent automation and connected systems. Choose an experience and try it for yourself.</p></div><div class="lab"><div class="tabs" role="tablist" aria-label="Business experiences" id="tabs"></div><div id="workspace" role="tabpanel" tabindex="0"></div><div class="foot"><small>NOVA: local live API / other experiences: simulated / fictional data</small><button id="reset">Reset experience ↺</button></div></div></section></main><footer class="footer"><span class="mono">YK. / Interactive experiences</span><span class="mono">Made for curious minds ↗</span></footer><script src="./nova-config.js"></script><script>
+</style><style id="yk-global-width">
+/* yk-global-width-v1 */
+:root { --yk-content-max: 1160px; --yk-gutter: max(6vw, calc((100% - var(--yk-content-max)) / 2)); }
+.wrap, main.wrap, main.wrap.gallery, #yk-case-footer {
+  box-sizing: border-box;
+  width: min(88%, var(--yk-content-max)) !important;
+  max-width: var(--yk-content-max) !important;
+  margin-left: auto !important; margin-right: auto !important;
+  padding-left: 0 !important; padding-right: 0 !important;
+}
+header.nav { padding-left: var(--yk-gutter) !important; padding-right: var(--yk-gutter) !important; }
+main.wrap > #detail, main.wrap > #detail.yk-editorial,
+main.wrap #detail.yk-editorial .yk-ed-reading, main.wrap > #yk-case-next {
+  box-sizing: border-box; width: 100%; max-width: none !important; min-width: 0;
+  margin-left: auto; margin-right: auto;
+}
+@media (max-width: 700px) {
+  :root { --yk-gutter: 5vw; }
+  .wrap, main.wrap, main.wrap.gallery, #yk-case-footer { width: 90% !important; }
+}
+/* end yk-global-width-v1 */
+</style>
+</head><body><header class="nav"><div class="logo">YK<span class="accent">.</span></div><span class="mono muted">CRM / CODE / AI — EXPERIENCE PREVIEW</span><button id="theme" aria-pressed="false">Light mode</button></header><main class="wrap"><section id="experiences"><div class="sectionhead"><div><span class="mono accent">04 / Interactive experiences</span><h2>Built for<br><span class="accent">the real world.</span></h2></div><p>Explore how I solve everyday business challenges through Salesforce, intelligent automation and connected systems. Choose an experience and try it for yourself.</p></div><div class="lab"><div class="tabs" role="tablist" aria-label="Business experiences" id="tabs"></div><div id="workspace" role="tabpanel" tabindex="0"></div><div class="foot"><small>NOVA: local live API / other experiences: simulated / fictional data</small><button id="reset">Reset experience ↺</button></div></div></section></main><footer class="footer"><span class="mono">YK. / Interactive experiences</span><span class="mono">Made for curious minds ↗</span></footer><script src="./nova-config.js"></script><script>
 'use strict';
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'}).format(n), stamp=()=>new Date().toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});let active=0;
 const labels=['Agentforce AI','Connected Commerce','Digital University','Intelligent Sales'];const initial=()=>({chat:[],caseId:null,product:0,qty:1,paid:false,fail:false,order:null,student:{name:'',program:'Computer Science',stage:0},quote:{account:'Meridian Technologies',units:10,discount:10,stage:'Draft',route:''}});let state=initial();const products=[{name:'Studio Wireless',price:149,desc:'Over-ear headphones'},{name:'Studio Mini',price:89,desc:'Portable speaker'},{name:'Studio Buds',price:69,desc:'Wireless earbuds'}];
