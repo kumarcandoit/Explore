@@ -365,3 +365,101 @@
 #novaLab .nl-bubble .nova-rich table{border-collapse:collapse;font:inherit;width:max-content;min-width:100%;}
 #novaLab .nl-bubble .nova-rich th,#novaLab .nl-bubble .nova-rich td{border:1px solid #d3dee9;padding:.4em .55em;text-align:left;vertical-align:top;white-space:normal;max-width:18em;}
 #novaLab .nl-bubble .nova-rich th{font-weight:700;}
+
+/* NOVA product cards v1 */
+#novaLab .nl-product-list{display:grid;gap:9px;margin-top:12px;min-width:0;max-width:100%;}
+#novaLab .nl-product-caption{font-size:10px;color:#536679;display:block;line-height:1.4;}
+#novaLab .nl-product-card{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;align-items:start;background:#fff;border:1px solid #d6e0e9;border-radius:12px;padding:9px;color:#18324a;text-align:left;}
+#novaLab .nl-product-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:7px;}
+#novaLab .nl-product-info{display:grid;gap:4px;min-width:0;overflow-wrap:anywhere;}
+#novaLab .nl-product-info strong{font-size:13px;line-height:1.3;color:#18324a;}
+#novaLab .nl-product-price{font-weight:600;font-size:14px;color:#18324a;}
+#novaLab .nl-product-info small{font-size:11px;line-height:1.4;color:#536679;}
+#novaLab .nl-product-info button{justify-self:start;background:white;color:#135b98;border:1px solid #c6d7e5;border-radius:7px;padding:5px 8px;font-size:11px;white-space:normal;text-align:left;cursor:pointer;}
+#novaLab .nl-product-info button:disabled{opacity:.5;cursor:default;}
+@media(max-width:420px){#novaLab .nl-product-card{grid-template-columns:64px minmax(0,1fr);gap:7px;padding:7px;}}
+
+/* NOVA integrated responses v2 */
+#novaLab .nl-product-list{margin:8px 0;gap:8px;white-space:normal;}
+#novaLab .nl-product-card{grid-template-columns:76px minmax(0,1fr);gap:8px;padding:9px;white-space:normal;}
+#novaLab .nl-product-info,#novaLab .nl-product-info strong,#novaLab .nl-product-price,#novaLab .nl-product-feature,#novaLab .nl-product-info button,#novaLab .nl-product-strip button,#novaLab .nl-product-strip span{font:inherit;letter-spacing:normal;text-transform:none;white-space:normal;line-height:1.4;}
+#novaLab .nl-product-info strong,#novaLab .nl-product-price{font-weight:600;}
+#novaLab .nl-product-feature{color:#536679;font-size:.9em;}
+#novaLab .nl-product-info button{font-size:.9em;}
+#novaLab .nl-product-details{grid-column:1/-1;font:inherit;color:inherit;}
+#novaLab .nl-product-details .nova-rich p{margin:0 0 .25em;}
+#novaLab .nl-product-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(75px,1fr));gap:8px;margin:0 0 10px;white-space:normal;}
+#novaLab .nl-product-strip button{border:1px solid #d6e0e9;border-radius:8px;background:#fff;color:#19334c;padding:6px;cursor:pointer;min-width:0;}
+#novaLab .nl-product-strip img{display:block;width:100%;max-width:96px;height:auto;aspect-ratio:1;object-fit:contain;border-radius:6px;margin:0 auto 5px;}
+#novaLab .nl-product-strip span{display:block;font-size:.85em;}
+
+/* NOVA compact cards v3 */
+#novaLab .nl-bubble .nl-product-list{display:grid;gap:8px;margin:8px 0;padding:0;border:0;min-width:0;width:100%;white-space:normal;}
+#novaLab .nl-bubble .nl-product-list::before,#novaLab .nl-bubble .nl-product-list::after,#novaLab .nl-bubble .nl-product-card::before,#novaLab .nl-bubble .nl-product-card::after{content:none;display:none;}
+#novaLab .nl-bubble .nl-product-card{display:grid;grid-template-columns:84px minmax(0,1fr);align-items:center;gap:10px;margin:0;padding:8px;border:1px solid #d6e0e9;border-radius:10px;min-height:0;white-space:normal;}
+#novaLab .nl-bubble .nl-product-info{gap:3px;font:inherit;letter-spacing:normal;text-transform:none;}
+#novaLab .nl-bubble .nl-product-info strong{font:inherit;font-weight:600;line-height:1.35;}
+#novaLab .nl-bubble .nl-product-price{font:inherit;font-weight:600;}
+#novaLab .nl-bubble .nl-product-feature{font:inherit;font-size:.9em;line-height:1.35;letter-spacing:normal;text-transform:none;}
+#novaLab .nl-bubble .nl-product-info button{font:inherit;font-size:.86em;line-height:1.3;letter-spacing:normal;text-transform:none;}
+@media(max-width:420px){#novaLab .nl-bubble .nl-product-card{grid-template-columns:60px minmax(0,1fr);gap:7px;}}
+
+/* NOVA discovery comparison v4 */
+#novaLab .nl-bubble .nl-catalog-comparison{max-width:100%;overflow-x:auto;margin:8px 0;white-space:normal;}
+#novaLab .nl-catalog-comparison table{border-collapse:collapse;width:100%;font:inherit;font-size:.9em;line-height:1.4;}
+#novaLab .nl-catalog-comparison th,#novaLab .nl-catalog-comparison td{font:inherit;vertical-align:top;text-align:left;padding:7px;border:1px solid #d6e0e9;white-space:normal;text-transform:none;letter-spacing:normal;}
+#novaLab .nl-catalog-comparison th{font-weight:600;background:#f5f7fa;}
+#novaLab .nl-original-comparison{font:inherit;font-size:.9em;margin:8px 0;white-space:normal;}
+#novaLab .nl-original-comparison summary{cursor:pointer;color:#135b98;font:inherit;text-transform:none;letter-spacing:normal;}
+
+/* NOVA concise format v5 */
+#novaLab .nl-bubble .nova-rich ul{list-style:disc outside!important;padding-left:1.3em!important;}
+#novaLab .nl-bubble .nova-rich ol{list-style:decimal outside!important;padding-left:1.3em!important;}
+#novaLab .nl-bubble .nova-rich li{display:list-item!important;list-style-type:inherit!important;font:inherit;margin:.18em 0;}
+#novaLab .nl-bubble .nova-rich li::marker{color:currentColor;}
+#novaLab .nl-bubble .nl-catalog-comparison table{table-layout:fixed;width:100%;min-width:0;font:inherit;font-size:.9em;}
+#novaLab .nl-bubble .nl-catalog-comparison th,#novaLab .nl-bubble .nl-catalog-comparison td{padding:6px;overflow-wrap:anywhere;line-height:1.35;}
+#novaLab .nl-bubble .nl-catalog-comparison th:first-child{width:25%;}
+#novaLab .nl-bubble .nl-original-comparison{margin:6px 0 0;}
+
+/* NOVA expanded product specifications v6 */
+#novaLab .nl-bubble .nl-expanded-specs{white-space:normal;font:inherit;margin:6px 0 0;}
+#novaLab .nl-expanded-specs summary{font:inherit;font-size:.9em;color:#135b98;cursor:pointer;}
+#novaLab .nl-expanded-specs .nl-spec-close,#novaLab .nl-expanded-specs[open] .nl-spec-open{display:none;}
+#novaLab .nl-expanded-specs[open] .nl-spec-close{display:inline;}
+#novaLab .nl-expanded-specs .nl-spec-content{margin-top:10px;white-space:normal;}
+#novaLab .nl-expanded-specs .nl-spec-heading{font:inherit;font-weight:600;margin:10px 0 6px;color:inherit;text-transform:none;letter-spacing:normal;}
+#novaLab .nl-expanded-specs table{border-collapse:collapse;width:100%;table-layout:fixed;font:inherit;font-size:.9em;}
+#novaLab .nl-expanded-specs th,#novaLab .nl-expanded-specs td{font:inherit;text-align:left;vertical-align:top;white-space:normal;overflow-wrap:anywhere;padding:6px 4px;border:0;border-bottom:1px solid #dce6ef;background:transparent;text-transform:none;letter-spacing:normal;color:inherit;}
+#novaLab .nl-expanded-specs th{width:38%;color:#526576;}
+#novaLab .nl-expanded-specs ul{list-style:disc outside!important;padding-left:1.3em!important;margin:4px 0 8px;}
+#novaLab .nl-expanded-specs li{display:list-item!important;list-style-type:disc!important;font:inherit;margin:3px 0;}
+#novaLab .nl-expanded-specs .nl-spec-note{font:inherit;font-size:.86em;line-height:1.45;color:#526576;margin:8px 0 0;text-transform:none;letter-spacing:normal;}
+
+/* NOVA exclusive product details v7 */
+#novaLab .nl-exclusive-specs{white-space:normal;font:inherit;}
+#novaLab .nl-exclusive-specs:has(>details[open])>.nl-spec-preview{display:none;}
+#novaLab .nl-exclusive-specs>details[open]{position:relative;padding-bottom:1.7em;}
+#novaLab .nl-exclusive-specs>details[open]>summary{position:absolute;bottom:0;left:0;}
+#novaLab .nl-exclusive-specs .nl-spec-content{margin-top:0;}
+
+/* NOVA simple product details v8 */
+#novaLab .nl-bubble .nl-simple-details{font:inherit;color:inherit;white-space:normal;letter-spacing:normal;text-transform:none;}
+#novaLab .nl-simple-head{display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:1px solid #e0e7ed;}
+#novaLab .nl-simple-head img{display:block;width:88px;height:88px;flex:0 0 88px;object-fit:contain;border-radius:6px;}
+#novaLab .nl-simple-head>div{min-width:0;}
+#novaLab .nl-simple-name,#novaLab .nl-simple-price,#novaLab .nl-simple-heading{font:inherit;font-weight:600;color:inherit;letter-spacing:normal;text-transform:none;}
+#novaLab .nl-simple-price{margin-top:5px;}
+#novaLab .nl-simple-heading{margin:10px 0 6px;}
+#novaLab .nl-simple-details ul{display:block;list-style:disc outside!important;padding:0 0 0 1.3em!important;margin:0!important;}
+#novaLab .nl-simple-details li{display:list-item!important;list-style-type:disc!important;font:inherit;margin:3px 0;white-space:normal;}
+
+/* NOVA global formatting v9 */
+#novaLab .nl-bubble .nova-rich{font:inherit;white-space:normal;letter-spacing:normal;text-transform:none;}
+#novaLab .nl-bubble .nova-rich p{font:inherit;margin:0 0 .5em;line-height:inherit;}
+#novaLab .nl-bubble .nova-rich ul,#novaLab .nl-bubble .nova-rich ol{display:block!important;margin:.25em 0 .65em!important;padding:0 0 0 1.35em!important;}
+#novaLab .nl-bubble .nova-rich ul{list-style:disc outside!important;}
+#novaLab .nl-bubble .nova-rich ol{list-style:decimal outside!important;}
+#novaLab .nl-bubble .nova-rich li{display:list-item!important;list-style-type:inherit!important;font:inherit;line-height:inherit;letter-spacing:normal;text-transform:none;margin:.15em 0!important;padding:0;}
+#novaLab .nl-bubble .nova-rich li::marker{content:normal;color:currentColor;}
+#novaLab .nl-bubble .nova-rich > :last-child{margin-bottom:0!important;}
