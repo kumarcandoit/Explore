@@ -677,4 +677,183 @@ if(!open)button.focus();});})();
 })();
 </script>
 
+
+<style id="ykq-premium-ui">
+
+/* Contact form colour system */
+body:has(#ykq-form) {
+    --ykq-surface: #242822;
+    --ykq-field: #151814;
+    --ykq-border: #454b40;
+    --ykq-text: #f4f5ef;
+    --ykq-muted: #a5ada1;
+    --ykq-pill: #30362d;
+    --ykq-accent: #d2ff4d;
+}
+
+body.light:has(#ykq-form) {
+    --ykq-surface: #f1f3ed;
+    --ykq-field: #ffffff;
+    --ykq-border: #c8cec3;
+    --ykq-text: #20251e;
+    --ykq-muted: #737b70;
+    --ykq-pill: #e5e9df;
+}
+
+/* Modal surface */
+:is(dialog, [role="dialog"], div):has(> #ykq-form) {
+    background: var(--ykq-surface);
+    border-color: var(--ykq-border);
+    box-shadow: 0 24px 90px rgba(0,0,0,.40);
+    border-radius: 20px;
+}
+
+dialog:has(#ykq-form)::backdrop {
+    background: rgba(8,10,8,.78);
+    backdrop-filter: blur(10px);
+}
+
+/* Typography */
+#ykq-form label,
+#ykq-form legend {
+    color: var(--ykq-text);
+    font-size: 13px;
+    font-weight: 550;
+    letter-spacing: .01em;
+}
+
+/* Fields, budget and timeline */
+#ykq-form input:not([type="checkbox"]):not([type="hidden"]),
+#ykq-form select,
+#ykq-form textarea {
+    background-color: var(--ykq-field);
+    border: 1px solid var(--ykq-border);
+    color: var(--ykq-text);
+    border-radius: 9px;
+    padding: 13px 15px;
+    font-size: 14px;
+    transition: border-color .2s, box-shadow .2s;
+}
+
+#ykq-form select {
+    min-height: 46px;
+    padding-right: 32px;
+}
+
+#ykq-form select option {
+    background: var(--ykq-field);
+    color: var(--ykq-text);
+}
+
+#ykq-form textarea {
+    min-height: 108px;
+    resize: vertical;
+}
+
+#ykq-form input::placeholder,
+#ykq-form textarea::placeholder {
+    color: var(--ykq-muted);
+}
+
+#ykq-form input:focus,
+#ykq-form select:focus,
+#ykq-form textarea:focus {
+    outline: none;
+    border-color: #a0c436;
+    box-shadow: 0 0 0 3px rgba(160,196,54,.14);
+}
+
+/* Service selection */
+#ykq-form .ykq-pills {
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+#ykq-form .ykq-pills label span {
+    background: var(--ykq-pill);
+    border: 1px solid var(--ykq-border);
+    color: var(--ykq-text);
+    padding: 10px 15px;
+    border-radius: 30px;
+    transition: all .2s ease;
+}
+
+#ykq-form .ykq-pills label:hover span {
+    border-color: #a0c436;
+}
+
+#ykq-form .ykq-pills input:checked + span {
+    background: var(--ykq-accent);
+    border-color: #a0c436;
+    color: #151814;
+}
+
+/* Send enquiry */
+#ykq-form .ykq-send {
+    background: var(--ykq-accent);
+    color: #11150d;
+    border-radius: 9px;
+    min-height: 48px;
+    font-weight: 650;
+}
+
+#ykq-form .ykq-send:hover {
+    background: #e0ff83;
+}
+
+#ykq-form .ykq-send:focus-visible {
+    outline: 2px solid #829f28;
+    outline-offset: 3px;
+}
+
+/* Direct contact links */
+:is(dialog, [role="dialog"], div):has(> #ykq-form)
+a:is([href*="upwork.com"], [href*="linkedin.com"],
+[href*="wa.me"], [href*="whatsapp.com"]) {
+    background: var(--ykq-pill);
+    border-color: var(--ykq-border);
+    border-radius: 9px;
+    transition: border-color .2s, background .2s;
+}
+
+:is(dialog, [role="dialog"], div):has(> #ykq-form)
+a:is([href*="upwork.com"], [href*="linkedin.com"],
+[href*="wa.me"], [href*="whatsapp.com"]):hover {
+    border-color: #a0c436;
+}
+
+@media (max-width: 640px) {
+    #ykq-form .ykq-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+
+
+
+
+
+<style id="ykq-compact-width">
+
+/* Outer modal */
+dialog:has(#ykq-form),
+[role="dialog"]:has(#ykq-form) {
+    width: min(800px, calc(100vw - 32px)) !important;
+    max-width: 800px !important;
+    margin: auto !important;
+    box-sizing: border-box;
+}
+
+/* Inner form container */
+div:has(> #ykq-form) {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-inline: auto !important;
+    box-sizing: border-box;
+    box-shadow: none !important;
+}
+
+</style>
+
 </body></html>
